@@ -1,0 +1,9 @@
+node_modules
+*/node_modules
+.git
+data/raw
+data/.venv
+docs
+web/storybook-static
+web/test-results
+web/playwright-report
